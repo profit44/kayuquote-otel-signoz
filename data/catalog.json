@@ -1,0 +1,140 @@
+{
+  "_note": "Sample workshop price list for this demo, in IDR. Illustrative values, not a market survey.",
+  "currency": "IDR",
+  "sheet_size_mm": {
+    "width": 1220,
+    "length": 2440
+  },
+  "materials": [
+    {
+      "sku": "PLY-18",
+      "name": "Plywood 18mm",
+      "aliases": [
+        "18mm plywood",
+        "plywood 18mm",
+        "triplek 18mm",
+        "multiplek 18"
+      ],
+      "unit": "sheet",
+      "price": 285000,
+      "thickness_mm": 18
+    },
+    {
+      "sku": "PLY-12",
+      "name": "Plywood 12mm",
+      "aliases": ["12mm plywood", "plywood 12mm", "triplek 12mm"],
+      "unit": "sheet",
+      "price": 215000,
+      "thickness_mm": 12
+    },
+    {
+      "sku": "PLY-09",
+      "name": "Plywood 9mm",
+      "aliases": [
+        "9mm plywood",
+        "plywood 9mm",
+        "triplek 9mm"
+      ],
+      "unit": "sheet",
+      "price": 165000,
+      "thickness_mm": 9
+    },
+    {
+      "sku": "MDF-18",
+      "name": "MDF 18mm",
+      "aliases": [
+        "18mm mdf",
+        "mdf 18mm"
+      ],
+      "unit": "sheet",
+      "price": 310000,
+      "thickness_mm": 18
+    },
+    {
+      "sku": "BLK-18",
+      "name": "Blockboard 18mm",
+      "aliases": [
+        "blockboard",
+        "block board 18mm",
+        "teak block 18"
+      ],
+      "unit": "sheet",
+      "price": 340000,
+      "thickness_mm": 18
+    },
+    {
+      "sku": "HPL-W",
+      "name": "HPL white",
+      "aliases": [
+        "hpl",
+        "hpl white",
+        "white hpl"
+      ],
+      "unit": "sheet",
+      "price": 145000,
+      "thickness_mm": 1
+    },
+    {
+      "sku": "EDG-PVC",
+      "name": "PVC edge banding 22mm",
+      "aliases": [
+        "edge banding",
+        "pvc edge",
+        "edging"
+      ],
+      "unit": "meter",
+      "price": 4500
+    },
+    {
+      "sku": "HNG-SC",
+      "name": "Soft-close hinge",
+      "aliases": [
+        "hinge",
+        "soft close hinge",
+        "engsel"
+      ],
+      "unit": "piece",
+      "price": 18000
+    },
+    {
+      "sku": "SLD-DR",
+      "name": "Drawer slide 400mm",
+      "aliases": [
+        "drawer slide",
+        "slide",
+        "rel laci"
+      ],
+      "unit": "pair",
+      "price": 65000
+    },
+    {
+      "sku": "FIN-PU",
+      "name": "PU clear finish",
+      "aliases": [
+        "pu finish",
+        "clear finish",
+        "finishing"
+      ],
+      "unit": "liter",
+      "price": 120000
+    }
+  ],
+  "labor": {
+    "cabinet": {
+      "base": 350000,
+      "per_sheet": 90000
+    },
+    "shelf": {
+      "base": 150000,
+      "per_sheet": 60000
+    },
+    "table": {
+      "base": 300000,
+      "per_sheet": 80000
+    },
+    "wardrobe": {
+      "base": 600000,
+      "per_sheet": 110000
+    }
+  }
+}

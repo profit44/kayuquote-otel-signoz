@@ -1,0 +1,36 @@
+[
+  {
+    "id": "hold-01",
+    "text": "Please quote a cabinet with 4 sheets of 18mm plywood and 4 hinges.",
+    "expected": {
+      "PLY-18": 4,
+      "HNG-SC": 4
+    }
+  },
+  {
+    "id": "hold-02",
+    "text": "Penawaran lemari pakaian: 6 lembar triplek 18mm, 3 lembar HPL white, 10 engsel.",
+    "expected": {
+      "PLY-18": 6,
+      "HPL-W": 3,
+      "HNG-SC": 10
+    }
+  },
+  {
+    "id": "hold-03",
+    "text": "Table quote: 3 sheets of blockboard 18mm, 6 meters of edging, 1 liter finishing.",
+    "expected": {
+      "BLK-18": 3,
+      "EDG-PVC": 6,
+      "FIN-PU": 1
+    }
+  },
+  {
+    "id": "hold-04",
+    "text": "Quote a shelf: 2 sheets of 9mm plywood and 5 meters of edge banding.",
+    "expected": {
+      "PLY-09": 2,
+      "EDG-PVC": 5
+    }
+  }
+]

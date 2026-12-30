@@ -1,0 +1,51 @@
+[
+  {
+    "id": "dev-01",
+    "text": "Quote a cabinet: 3 sheets of 18mm plywood and 6 soft-close hinges.",
+    "expected": {
+      "PLY-18": 3,
+      "HNG-SC": 6
+    }
+  },
+  {
+    "id": "dev-02",
+    "text": "I need a quote for a shelf using 2 sheets of MDF 18mm and 10 meters of PVC edge banding.",
+    "expected": {
+      "MDF-18": 2,
+      "EDG-PVC": 10
+    }
+  },
+  {
+    "id": "dev-03",
+    "text": "Tolong buatkan penawaran meja: 2 lembar blockboard 18mm dan 4 meter edge banding.",
+    "expected": {
+      "BLK-18": 2,
+      "EDG-PVC": 4
+    }
+  },
+  {
+    "id": "dev-04",
+    "text": "Wardrobe quote please: 5 sheets of plywood 18mm, 2 sheets of HPL white, 8 hinges and 3 pairs of drawer slides.",
+    "expected": {
+      "PLY-18": 5,
+      "HPL-W": 2,
+      "HNG-SC": 8,
+      "SLD-DR": 3
+    }
+  },
+  {
+    "id": "dev-05",
+    "text": "Quote for a cabinet 180 cm wide, using 4 sheets of 12mm plywood.",
+    "expected": {
+      "PLY-12": 4
+    }
+  },
+  {
+    "id": "dev-06",
+    "text": "Shelf quote: 1 sheet of plywood 9mm, 1 liter PU clear finish.",
+    "expected": {
+      "PLY-09": 1,
+      "FIN-PU": 1
+    }
+  }
+]
